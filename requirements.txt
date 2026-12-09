@@ -1,3 +1,6 @@
 tensorflow==2.21.0
 numpy
+pandas
+pillow
+streamlit
 pytest==8.3.5
